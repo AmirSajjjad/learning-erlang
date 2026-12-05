@@ -1,0 +1,16 @@
+{application, contact_manager,
+ [
+  {description, "Contact Manager Application"},
+  {vsn, "0.1.0"},
+
+  {registered, []},
+
+  {mod, {contact_manager_app, []}},
+
+  {applications, [
+      kernel,
+      stdlib
+  ]},
+
+  {env, []}
+ ]}.
