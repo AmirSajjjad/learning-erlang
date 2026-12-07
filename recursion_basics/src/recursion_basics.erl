@@ -39,7 +39,7 @@ reverse_list([Head | Tail], Acc) -> reverse_list(Tail, [Head | Acc]).
 
 
 %% factorial of a integer
--spec factorial(integer()) -> atom().
+-spec factorial(integer()) -> response(integer()).
 factorial(N) when is_integer(N), N >= 0 -> {ok, factorial(N, 1)};
 factorial(_) -> {error, "invalid Input. Input must be integer and posetive"}.
 
